@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Neon Dodger Online Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Neon Dodger</h1>
+        <p class="subtitle">A lightweight online browser game. Survive, score, and challenge friends by sharing your high score.</p>
+        <div class="stats">
+          <div>Score: <strong id="score">0</strong></div>
+          <div>High score: <strong id="highScore">0</strong></div>
+          <div>Speed: <strong id="speed">1.0x</strong></div>
+        </div>
+        <div class="controls">
+          <button id="startBtn">Start game</button>
+          <button id="pauseBtn" disabled>Pause</button>
+        </div>
+        <p class="help">Use <kbd>←</kbd> and <kbd>→</kbd> to move. Avoid incoming blocks.</p>
+      </section>
+      <canvas id="game" width="480" height="640" aria-label="Neon Dodger game board"></canvas>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
